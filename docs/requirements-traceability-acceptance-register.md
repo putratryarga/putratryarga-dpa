@@ -887,3 +887,21 @@ All exact-source checks at `8c244fe` are SUCCESS: Guide/Browser push [4500544621
 The current external-source correction is: OpenAI lists Indonesia as Available for self-service (subject to advertiser legal-entity and account provisioning); Microsoft lists eight learning paths; Meta CAPI v25 details remain unverified because the issuer page returned HTTP429. No change to formal curriculum, assessment, resource-fit, agency or SME acceptance status follows from these source updates.
 
 **Final acceptance:** technical structural/local-browser verification VERIFIED; curriculum acceptance INCOMPLETE; controlled learner pilot NOT APPROVED; general release NOT READY. Continue to hold merge/production pending remaining acceptance and explicit owner approval.
+
+## 30 November 2026 — targeted source remediation and release gate
+
+**Reviewed application/source HEAD:** `c89c35a9fdc77f8ad0a96946e9b10fca24ca3f05` (PR #7 was 662 ahead / 0 behind, 191 files, 71,613 additions, 367 deletions at this source snapshot; merge-base `64f96437bcdb8499add1affbad102283dfe7d8b4`).
+
+### T05-CH07 source evidence update
+- Added the official Meta Conversions API Parameters v25.0 page, TikTok Events API Getting Started, and TikTok Website Data Connection Setup Methods (July 2026) to the learner-facing source map and reconciled the 169-objective source-fit register plus T05 review CSV/Markdown.
+- Meta v25.0 page content is now accessible through the current research index and supports version-specific parameter/hash distinctions. Verify the current Graph API version before implementation; do not treat the page as a blanket data-sharing permission.
+- TikTok's official guidance supports Pixel/Events API setup choices, cross-functional privacy/legal review, and validation; combined setup requires deduplication controls.
+- **Status remains PARTIAL / IN REVIEW**, not VERIFIED or ACCEPTED. Still open: account access from Indonesia, current Meta version alignment, consent/lawful-basis assessment, data minimisation, real-stack event/dedup QA, independent technical review and SME sign-off.
+
+### Release decision and latest evidence boundary
+- Preview deployment `dpl_7QRLhkAwGd9zuKV5nYzPt3owPzDh` was READY from exact source SHA `c89c35a9fdc77f8ad0a96946e9b10fca24ca3f05`; Vercel status SUCCESS.
+- GitHub Actions for `c89c35a` had not yet been verified at the time of this addendum. The last fully evidenced exact-head workflow set remains the prior snapshot `ca4754e`; do not infer new CI PASS.
+- Vercel deployment-host SSO remains enabled, so friend/learner Preview access is not yet established.
+- Production remains on main SHA `640b1924a6b200fac83df1dcac1ddd1e8b9ea61d`, unchanged.
+
+**Acceptance statuses remain:** technical structural QA VERIFIED only for the exact revision with recorded passing checks; curriculum INCOMPLETE; assessment INCOMPLETE; resource/credential acceptance INCOMPLETE; agency evidence INCOMPLETE; controlled pilot NOT APPROVED; production release NOT APPROVED; general release NOT READY.
