@@ -904,6 +904,18 @@ var DPA_CHAPTER_RESOURCE_MAP = {
       "url": "https://trainingworkshops.facebookblueprint.com/student/collection/515315/path/582128"
     },
     {
+      "title": "Meta Conversions API — Parameters (v25.0, version-specific)",
+      "url": "https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/v25.0/"
+    },
+    {
+      "title": "TikTok Events API — Getting Started",
+      "url": "https://ads.tiktok.com/resources/help/article/getting-started-events-api?redirected=1"
+    },
+    {
+      "title": "TikTok Website Data Connection Setup Methods (July 2026)",
+      "url": "https://ads.tiktok.com/resources/help/article/website-data-connection-setup-methods?lang=en"
+    },
+    {
       "title": "Meta Blueprint",
       "url": "https://www.facebookblueprint.com/student/catalog?edition=starter"
     },
