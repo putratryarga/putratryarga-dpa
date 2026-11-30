@@ -86,11 +86,11 @@ These routes identify where the reviewer should go next. They do not assert that
 
 **Desk disposition:** PARTIAL. **Objective fit:** OPEN. **Indonesia access/cost:** OPEN. **Technical accuracy:** OPEN. **SME:** OPEN. **Learner pilot:** OPEN.
 
-**Evidence observed:** The routes do not substitute for technical implementation sources for Pixel/CAPI/Events API, event payload, deduplication and consent QA. Existing mapped route(s): Meta Blueprint — https://www.facebookblueprint.com/student/catalog?edition=starter ; TikTok Academy — https://ads.tiktok.com/business/id/academy
+**Evidence observed (30 November 2026):** Added direct primary sources: [Meta Conversions API Parameters v25.0](https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/v25.0/), [TikTok Events API Getting Started](https://ads.tiktok.com/resources/help/article/getting-started-events-api?redirected=1), and [TikTok Website Data Connection Setup Methods (July 2026)](https://ads.tiktok.com/resources/help/article/website-data-connection-setup-methods?lang=en). Meta's versioned parameter page identifies web-event requirements and distinguishes hashed customer identifiers from identifiers that must not be hashed. TikTok's current setup guidance recommends Pixel + Events API as a dual-channel setup, with deduplication required when both channels send the same event. This replaces the previous generic-academy-only source gap.
 
-**Material gap:** Pixel, Conversions API and Events API need event schemas, parameters, deduplication, consent, minimisation and implementation QA.
+**Material gap:** The Meta page is explicitly v25.0 and must be checked against the deployed/current Marketing API version before implementation. TikTok's guidance is not an Indonesia account-eligibility test. The sources do not establish lawful basis, consent implementation, data minimisation design, deduplication correctness in a real stack, or end-to-end QA.
 
-**Required next step:** Add exact chapter-level primary source(s), a worked Indonesia-context exercise and a reproducible QA artefact; independently verify technical claims, regional access, language and cost; obtain qualified SME sign-off.
+**Required next step:** Build and test a synthetic event map and deduplication QA artefact; check current Meta API version and exact account access; have a privacy/measurement specialist review consent, purpose, minimisation and data-sharing scope. Formal objective fit, Indonesia access and SME acceptance remain OPEN.
 
 ### DPA-T05-CH08 — Learning Phase, Pacing, Frequency & Troubleshooting
 
