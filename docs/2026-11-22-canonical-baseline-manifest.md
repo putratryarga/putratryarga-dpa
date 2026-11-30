@@ -240,3 +240,22 @@ The exact-source Guide validator passed 169/169 core guide/resource maps and cre
 - Historical and count reconciliations are in the inventory section above and in the preceding dated snapshot addenda.
 
 **Release state remains NOT READY.** PR #7 remains draft/unmerged. Production is unchanged.
+
+## 30 November 2026 — targeted Paid Social tracking-source remediation
+
+**Reviewed application/source HEAD:** `c89c35a9fdc77f8ad0a96946e9b10fca24ca3f05`. At this snapshot PR #7 was OPEN / DRAFT / UNMERGED, 662 commits ahead / 0 behind `main`, 191 changed files, 71,613 additions and 367 deletions; merge-base remains `64f96437bcdb8499add1affbad102283dfe7d8b4`.
+
+### What changed and what was independently checked
+- `chapter-resources.js` now maps Paid Social chapter DPA-T05-CH07 to the Meta Conversions API parameter reference (v25.0), TikTok Events API Getting Started, and TikTok Website Data Connection Setup Methods (July 2026), in addition to its existing Blueprint/Academy learning routes.
+- `docs/169-objective-resource-fit-register.csv`, `docs/T05-10-chapter-source-fit-review.csv`, and `docs/T05-10-chapter-source-fit-review.md` were aligned to the new source evidence.
+- Meta's indexed v25.0 parameter page is now readable in this research pass. It distinguishes web-event requirements (including `client_user_agent`, `action_source`, and `event_source_url`) and identifies customer fields requiring hashing versus identifiers that must not be hashed. This is version-specific guidance, not permission to transmit personal data or legal advice.
+- TikTok's official setup page (last updated April 2025) says to define events/parameters/match keys with Marketing, Legal and Technical teams, review privacy/data terms, choose an integration method, and validate with diagnostics. Its July 2026 data-connection page describes Pixel, Events API, or both, and recommends the combined setup while noting deduplication work.
+- This remediation closes the prior **generic-source-only gap** for T05-CH07. It does **not** close objective fit, technical acceptance, Indonesia account access, consent/legal review, implementation QA, or SME sign-off. T05-CH07 remains PARTIAL / OPEN.
+
+### Exact deployment and QA boundary
+- Preview deployment `dpl_7QRLhkAwGd9zuKV5nYzPt3owPzDh` was verified READY from exact application/source HEAD `c89c35a9fdc77f8ad0a96946e9b10fca24ca3f05`: [Preview URL](https://putratryarga-ng9wdf1aj-elric3.vercel.app/). Vercel status check SUCCESS.
+- GitHub Actions exact-head results for this new source revision were not yet verified at the time this addendum was written. The prior all-green CI evidence at `ca4754e` is not silently carried forward as a pass for `c89c35a`.
+- Production remains on `main` SHA `640b1924a6b200fac83df1dcac1ddd1e8b9ea61d`; no merge or production mutation was performed.
+- Vercel deployment-host SSO remains a practical blocker to inviting friends to the Preview without access configuration.
+
+**Release disposition unchanged:** technical structure is verified at the prior exact CI baseline; curriculum, assessment, source-fit, credential access, agency evidence and SME acceptance remain incomplete. Controlled pilot is not approved until a learner-accessible review environment and an explicit pilot protocol are available. General release remains NOT READY.
